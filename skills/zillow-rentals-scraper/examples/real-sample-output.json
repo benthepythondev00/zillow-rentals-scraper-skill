@@ -1,0 +1,1845 @@
+[{
+  "listingId": "2738891304",
+  "listingType": "building",
+  "name": "Lookout",
+  "url": "https://www.zillow.com/apartments/austin-tx/lookout/Ch7CPv/",
+  "address": "13059 Four Star Blvd, Austin, TX 78737",
+  "street": "13059 Four Star Blvd",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78737",
+  "latitude": 30.204426,
+  "longitude": -97.98428,
+  "propertyType": "BUILDING",
+  "rentMin": 1330,
+  "rentMax": 2780,
+  "baseRentMin": 1274,
+  "baseRentMax": 2724,
+  "bedsMin": 1,
+  "bedsMax": 3,
+  "unitsAvailable": 42,
+  "unitTypes": [
+    {
+      "beds": 1,
+      "rentFrom": 1330
+    },
+    {
+      "beds": 2,
+      "rentFrom": 1976
+    },
+    {
+      "beds": 3,
+      "rentFrom": 2655
+    }
+  ],
+  "imageUrl": "https://photos.zillowstatic.com/fp/fac14343a0cf5680262386bef5fd1077-p_e.jpg",
+  "has3DTour": false,
+  "detailsLoaded": true,
+  "scrapedAt": "2026-12-29T16:25:37+00:00",
+  "phone": "(737) 355-7228",
+  "county": "Hays County",
+  "description": "Hill Country character, inside and out. Lookout Apartments near Belterra Village and Dripping Springs brings together warm interiors, views of the rolling hills, and spaces that make everyday living more enjoyable.Explore one-, two-, and three-bedroom apartment homes with two distinct finish packages: Oak and Ivory. Open layouts, quartz countertops, stainless steel appliances, and an included washer and dryer give you room to settle in with the details already in place.Beyond your front door, take work to the coworking lounge and private offices, spend an afternoon by the courtyard pool, or make time for a workout in the fitness center. Head to the skydeck for Hill Country views and an evening under the stars. Nearby shopping and dining at Belterra Village keep everyday essentials close.Explore the finishes, compare available floor plans, and find your home at Lookout.",
+  "floorPlans": [
+    {
+      "name": "A1",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 568,
+      "rentMin": 1330,
+      "rentMax": 1395,
+      "baseRentMin": 1274,
+      "baseRentMax": 1339,
+      "availableFrom": "2026-12-07",
+      "leaseTerm": "12 Months",
+      "units": [
+        {
+          "unit": "Unit 2317",
+          "rent": 1330,
+          "baseRent": 1274,
+          "sqft": 568,
+          "availableFrom": "2026-12-07"
+        },
+        {
+          "unit": "Unit 2417",
+          "rent": 1395,
+          "baseRent": 1339,
+          "sqft": 568,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 3304",
+          "rent": 1330,
+          "baseRent": 1274,
+          "sqft": 568,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 3404",
+          "rent": 1345,
+          "baseRent": 1289,
+          "sqft": 568,
+          "availableFrom": "now"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 633,
+      "rentMin": 1420,
+      "rentMax": 1460,
+      "baseRentMin": 1364,
+      "baseRentMax": 1404,
+      "availableFrom": "2026-12-07",
+      "leaseTerm": "12 Months",
+      "units": [
+        {
+          "unit": "Unit 1121",
+          "rent": 1460,
+          "baseRent": 1404,
+          "sqft": 633,
+          "availableFrom": "2026-12-15"
+        },
+        {
+          "unit": "Unit 2407",
+          "rent": 1445,
+          "baseRent": 1389,
+          "sqft": 633,
+          "availableFrom": "2026-12-07"
+        },
+        {
+          "unit": "Unit 3205",
+          "rent": 1425,
+          "baseRent": 1369,
+          "sqft": 633,
+          "availableFrom": "2027-02-01"
+        },
+        {
+          "unit": "Unit 3505",
+          "rent": 1420,
+          "baseRent": 1364,
+          "sqft": 633,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 3507",
+          "rent": 1420,
+          "baseRent": 1364,
+          "sqft": 633,
+          "availableFrom": "now"
+        }
+      ]
+    },
+    {
+      "name": "A4",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 773,
+      "rentMin": 1436,
+      "rentMax": 1661,
+      "baseRentMin": 1380,
+      "baseRentMax": 1605,
+      "availableFrom": "now",
+      "leaseTerm": "12 Months",
+      "units": [
+        {
+          "unit": "Unit 1320",
+          "rent": 1436,
+          "baseRent": 1380,
+          "sqft": 773,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 1508",
+          "rent": 1576,
+          "baseRent": 1520,
+          "sqft": 773,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 2208",
+          "rent": 1506,
+          "baseRent": 1450,
+          "sqft": 773,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 2214",
+          "rent": 1556,
+          "baseRent": 1500,
+          "sqft": 773,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 3410",
+          "rent": 1661,
+          "baseRent": 1605,
+          "sqft": 773,
+          "availableFrom": "now"
+        }
+      ]
+    },
+    {
+      "name": "A3",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 726,
+      "rentMin": 1441,
+      "rentMax": 1521,
+      "baseRentMin": 1385,
+      "baseRentMax": 1465,
+      "availableFrom": "now",
+      "leaseTerm": "12 Months",
+      "units": [
+        {
+          "unit": "Unit 1329",
+          "rent": 1456,
+          "baseRent": 1400,
+          "sqft": 726,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 3311",
+          "rent": 1456,
+          "baseRent": 1400,
+          "sqft": 726,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 3315",
+          "rent": 1441,
+          "baseRent": 1385,
+          "sqft": 726,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 3403",
+          "rent": 1521,
+          "baseRent": 1465,
+          "sqft": 726,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 3409",
+          "rent": 1521,
+          "baseRent": 1465,
+          "sqft": 726,
+          "availableFrom": "now"
+        }
+      ]
+    },
+    {
+      "name": "A5",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 831,
+      "rentMin": 1605,
+      "rentMax": 1670,
+      "baseRentMin": 1549,
+      "baseRentMax": 1614,
+      "availableFrom": "2026-12-14",
+      "leaseTerm": "12 Months",
+      "units": [
+        {
+          "unit": "Unit 1319",
+          "rent": 1605,
+          "baseRent": 1549,
+          "sqft": 831,
+          "availableFrom": "2026-12-14"
+        },
+        {
+          "unit": "Unit 1323",
+          "rent": 1605,
+          "baseRent": 1549,
+          "sqft": 831,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 1423",
+          "rent": 1670,
+          "baseRent": 1614,
+          "sqft": 831,
+          "availableFrom": "now"
+        }
+      ]
+    },
+    {
+      "name": "A6",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 870,
+      "rentMin": 1750,
+      "rentMax": 1845,
+      "baseRentMin": 1694,
+      "baseRentMax": 1789,
+      "availableFrom": "2027-01-11",
+      "leaseTerm": "12 Months",
+      "units": [
+        {
+          "unit": "Unit 1128",
+          "rent": 1750,
+          "baseRent": 1694,
+          "sqft": 870,
+          "availableFrom": "2027-01-11"
+        },
+        {
+          "unit": "Unit 2401",
+          "rent": 1845,
+          "baseRent": 1789,
+          "sqft": 870,
+          "availableFrom": "now"
+        }
+      ]
+    },
+    {
+      "name": "A4 ALT",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 921,
+      "rentMin": 1950,
+      "rentMax": 2095,
+      "baseRentMin": 1894,
+      "baseRentMax": 2039,
+      "availableFrom": "2026-12-15",
+      "leaseTerm": "12 Months",
+      "units": [
+        {
+          "unit": "Unit 1214",
+          "rent": 2095,
+          "baseRent": 2039,
+          "sqft": 921,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 1314",
+          "rent": 1950,
+          "baseRent": 1894,
+          "sqft": 921,
+          "availableFrom": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "name": "B2",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1002,
+      "rentMin": 1976,
+      "rentMax": 2091,
+      "baseRentMin": 1920,
+      "baseRentMax": 2035,
+      "availableFrom": "2027-02-22",
+      "leaseTerm": "12 Months",
+      "units": [
+        {
+          "unit": "Unit 1310",
+          "rent": 1976,
+          "baseRent": 1920,
+          "sqft": 1002,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 1416",
+          "rent": 2091,
+          "baseRent": 2035,
+          "sqft": 1002,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 1504",
+          "rent": 1992,
+          "baseRent": 1936,
+          "sqft": 1002,
+          "availableFrom": "2027-02-22"
+        },
+        {
+          "unit": "Unit 1510",
+          "rent": 2066,
+          "baseRent": 2010,
+          "sqft": 1002,
+          "availableFrom": "now"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 962,
+      "rentMin": 1980,
+      "rentMax": 2025,
+      "baseRentMin": 1924,
+      "baseRentMax": 1969,
+      "availableFrom": "2026-12-14",
+      "leaseTerm": "12 Months",
+      "units": [
+        {
+          "unit": "Unit 1406",
+          "rent": 2025,
+          "baseRent": 1969,
+          "sqft": 962,
+          "availableFrom": "2026-12-14"
+        },
+        {
+          "unit": "Unit 3202",
+          "rent": 1980,
+          "baseRent": 1924,
+          "sqft": 962,
+          "availableFrom": "2027-02-01"
+        },
+        {
+          "unit": "Unit 3302",
+          "rent": 2010,
+          "baseRent": 1954,
+          "sqft": 962,
+          "availableFrom": "now"
+        }
+      ]
+    },
+    {
+      "name": "B5",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1186,
+      "rentMin": 2205,
+      "rentMax": 2205,
+      "baseRentMin": 2149,
+      "baseRentMax": 2149,
+      "availableFrom": "now",
+      "leaseTerm": "12 Months",
+      "units": [
+        {
+          "unit": "Unit 1124",
+          "rent": 2205,
+          "baseRent": 2149,
+          "sqft": 1186,
+          "availableFrom": "now"
+        }
+      ]
+    },
+    {
+      "name": "B4",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1153,
+      "rentMin": 2246,
+      "rentMax": 2311,
+      "baseRentMin": 2190,
+      "baseRentMax": 2255,
+      "availableFrom": "2027-01-07",
+      "leaseTerm": "12 Months",
+      "units": [
+        {
+          "unit": "Unit 2305",
+          "rent": 2246,
+          "baseRent": 2190,
+          "sqft": 1153,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 2405",
+          "rent": 2311,
+          "baseRent": 2255,
+          "sqft": 1153,
+          "availableFrom": "2027-01-07"
+        }
+      ]
+    },
+    {
+      "name": "B3",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1133,
+      "rentMin": 2260,
+      "rentMax": 2260,
+      "baseRentMin": 2204,
+      "baseRentMax": 2204,
+      "availableFrom": "now",
+      "leaseTerm": "12 Months",
+      "units": [
+        {
+          "unit": "Unit 2215",
+          "rent": 2260,
+          "baseRent": 2204,
+          "sqft": 1133,
+          "availableFrom": "now"
+        }
+      ]
+    },
+    {
+      "name": "Townhome",
+      "beds": 2,
+      "baths": 2.5,
+      "sqft": 1547,
+      "rentMin": 2645,
+      "rentMax": 2645,
+      "baseRentMin": 2589,
+      "baseRentMax": 2589,
+      "availableFrom": "now",
+      "leaseTerm": "12 Months",
+      "units": [
+        {
+          "unit": "Unit 4102",
+          "rent": 2645,
+          "baseRent": 2589,
+          "sqft": 1547,
+          "availableFrom": "now"
+        }
+      ]
+    },
+    {
+      "name": "C1",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1362,
+      "rentMin": 2655,
+      "rentMax": 2770,
+      "baseRentMin": 2599,
+      "baseRentMax": 2714,
+      "availableFrom": "2027-02-15",
+      "leaseTerm": "12 Months",
+      "units": [
+        {
+          "unit": "Unit 2213",
+          "rent": 2675,
+          "baseRent": 2619,
+          "sqft": 1362,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 2313",
+          "rent": 2655,
+          "baseRent": 2599,
+          "sqft": 1362,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 2413",
+          "rent": 2770,
+          "baseRent": 2714,
+          "sqft": 1362,
+          "availableFrom": "2027-02-15"
+        }
+      ]
+    },
+    {
+      "name": "C3",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1522,
+      "rentMin": 2780,
+      "rentMax": 2780,
+      "baseRentMin": 2724,
+      "baseRentMax": 2724,
+      "availableFrom": "2027-01-13",
+      "leaseTerm": "12 Months",
+      "units": [
+        {
+          "unit": "Unit 1409",
+          "rent": 2780,
+          "baseRent": 2724,
+          "sqft": 1522,
+          "availableFrom": "2027-01-13"
+        }
+      ]
+    }
+  ],
+  "moveInSpecials": [
+    "Lease Today and Enjoy up to 10 WEEKS FREE! Plus Additional Incentives! Call for Details. Restrictions Apply."
+  ],
+  "petPolicy": [
+    {
+      "type": "cats",
+      "allowed": true,
+      "monthlyFee": 20,
+      "oneTimeFee": 400,
+      "deposit": null,
+      "maxNumber": 2
+    },
+    {
+      "type": "dogs",
+      "allowed": true,
+      "monthlyFee": 20,
+      "oneTimeFee": 400,
+      "deposit": null,
+      "maxNumber": 2
+    }
+  ],
+  "amenities": [
+    "Dryer",
+    "Washer",
+    "Club House: Clubhouse With WiFi In Common Areas",
+    "Game Room",
+    "Resident Lounge",
+    "In Unit: Washer & Dryer Included",
+    "Swimming Pool: Resort Inspired Pool With Seating",
+    "Personal Patio Or Balcony *",
+    "Gated Entry: Gated Access",
+    "Pet Park: Bark Park We Love Pets! *",
+    "Valet Trash",
+    "Skydeck With Unbeatable Views",
+    "Ceiling Fan",
+    "Distinctive Wood Inspired Flooring",
+    "Other",
+    "Parking Available: Garage & Reserved Parking Available"
+  ],
+  "totalUnits": 241,
+  "walkScore": 40,
+  "transitScore": 0,
+  "bikeScore": 22,
+  "photoCount": 40
+},
+{
+  "listingId": "2775876226",
+  "listingType": "building",
+  "name": "Big Valley",
+  "url": "https://www.zillow.com/apartments/manchaca-tx/big-valley/CqWYNF/",
+  "address": "2115 Big Valley Dr, Manchaca, TX 78652",
+  "street": "2115 Big Valley Dr",
+  "city": "Manchaca",
+  "state": "TX",
+  "zip": "78652",
+  "latitude": 30.12998,
+  "longitude": -97.85514,
+  "propertyType": "BUILDING",
+  "rentMin": 1392,
+  "rentMax": 2722,
+  "baseRentMin": 1265,
+  "baseRentMax": 2595,
+  "bedsMin": 0,
+  "bedsMax": 3,
+  "unitsAvailable": 63,
+  "unitTypes": [
+    {
+      "beds": 0,
+      "rentFrom": 1392
+    },
+    {
+      "beds": 1,
+      "rentFrom": 1487
+    },
+    {
+      "beds": 2,
+      "rentFrom": 1857
+    },
+    {
+      "beds": 3,
+      "rentFrom": 2702
+    }
+  ],
+  "imageUrl": "https://photos.zillowstatic.com/fp/eb71ac8779e26ad0ceba86c3926e9b0b-p_e.jpg",
+  "has3DTour": false,
+  "detailsLoaded": true,
+  "scrapedAt": "2026-12-29T16:25:37+00:00",
+  "phone": "(737) 252-8874",
+  "county": "Travis County",
+  "description": "All this space? Yeah, it's for you. Big Valley is posted up above the valley on its own little slice of South Austin, with big sky, wide-open green space and a view that just won't quit. It's laid-back, a little offbeat and feels like the Austin you fell for.\r\n\r\nChoose from studio, one-, two- and three-bedroom apartments with quartz countertops, stainless steel appliances, tiled backsplashes, in-home washers and dryers, oversized closets and a patio or balcony. Pick your look: white cabinets with a blue backsplash or sage cabinets with a white backsplash. Select homes add a built-in entry mudroom, a powder room or a personal yard.\r\n\r\nSoak up the views from the elevated pool deck, do absolutely nothing on the rooftop deck and lounge, or settle into the library and coworking space when it's time to focus. There's also an expansive fitness center with a Pilates reformer and virtual classes, a resident lounge, an entertainment kitchen and an outdoor lounge with a second kitchen. Pet-friendly and smoke-free.\r\n\r\nOut here, nature still calls the shots. Protected land sits just across the way and a bike path runs right through it all, while Manchaca's favorite bars are just down the road and I-35 and SH 45 give you a straight shot to downtown when it calls. Big Valley is calling.\n\nFloor plans are artist's rendering. All dimensions are approximate. Actual product and specifications may vary in dimension or detail. Not all features are available in every rental home. Please see a representative for details.",
+  "floorPlans": [
+    {
+      "name": "S1",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 563,
+      "rentMin": 1392,
+      "rentMax": 1412,
+      "baseRentMin": 1265,
+      "baseRentMax": 1285,
+      "availableFrom": "2027-03-01",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 1105",
+          "rent": 1392,
+          "baseRent": 1265,
+          "sqft": 563,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1205",
+          "rent": 1392,
+          "baseRent": 1265,
+          "sqft": 563,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1305",
+          "rent": 1402,
+          "baseRent": 1275,
+          "sqft": 563,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1405",
+          "rent": 1412,
+          "baseRent": 1285,
+          "sqft": 563,
+          "availableFrom": "2027-03-01"
+        }
+      ]
+    },
+    {
+      "name": "S11",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 574,
+      "rentMin": 1467,
+      "rentMax": 1487,
+      "baseRentMin": 1340,
+      "baseRentMax": 1360,
+      "availableFrom": "2027-03-01",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 1103",
+          "rent": 1467,
+          "baseRent": 1340,
+          "sqft": 574,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1203",
+          "rent": 1467,
+          "baseRent": 1340,
+          "sqft": 574,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1403",
+          "rent": 1487,
+          "baseRent": 1360,
+          "sqft": 574,
+          "availableFrom": "2027-03-01"
+        }
+      ]
+    },
+    {
+      "name": "A2H",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 696,
+      "rentMin": 1487,
+      "rentMax": 1487,
+      "baseRentMin": 1360,
+      "baseRentMax": 1360,
+      "availableFrom": "2027-01-15",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 3109",
+          "rent": 1487,
+          "baseRent": 1360,
+          "sqft": 696,
+          "availableFrom": "2027-01-15"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 696,
+      "rentMin": 1547,
+      "rentMax": 1547,
+      "baseRentMin": 1420,
+      "baseRentMax": 1420,
+      "availableFrom": "2027-04-12",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 2103",
+          "rent": 1547,
+          "baseRent": 1420,
+          "sqft": 696,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 2203",
+          "rent": 1547,
+          "baseRent": 1420,
+          "sqft": 696,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 2209",
+          "rent": 1547,
+          "baseRent": 1420,
+          "sqft": 696,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 3103",
+          "rent": 1547,
+          "baseRent": 1420,
+          "sqft": 696,
+          "availableFrom": "2027-04-12"
+        },
+        {
+          "unit": "Unit 3203",
+          "rent": 1547,
+          "baseRent": 1420,
+          "sqft": 696,
+          "availableFrom": "2027-04-12"
+        }
+      ]
+    },
+    {
+      "name": "A1",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 695,
+      "rentMin": 1557,
+      "rentMax": 1557,
+      "baseRentMin": 1430,
+      "baseRentMax": 1430,
+      "availableFrom": "2027-04-12",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 2107",
+          "rent": 1557,
+          "baseRent": 1430,
+          "sqft": 695,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 2206",
+          "rent": 1557,
+          "baseRent": 1430,
+          "sqft": 695,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 2208",
+          "rent": 1557,
+          "baseRent": 1430,
+          "sqft": 695,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 3105",
+          "rent": 1557,
+          "baseRent": 1430,
+          "sqft": 695,
+          "availableFrom": "2027-04-12"
+        },
+        {
+          "unit": "Unit 3108",
+          "rent": 1557,
+          "baseRent": 1430,
+          "sqft": 695,
+          "availableFrom": "2027-04-12"
+        }
+      ]
+    },
+    {
+      "name": "A11",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 707,
+      "rentMin": 1602,
+      "rentMax": 1652,
+      "baseRentMin": 1475,
+      "baseRentMax": 1525,
+      "availableFrom": "2027-03-01",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 1111",
+          "rent": 1602,
+          "baseRent": 1475,
+          "sqft": 707,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1211",
+          "rent": 1602,
+          "baseRent": 1475,
+          "sqft": 707,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1311",
+          "rent": 1612,
+          "baseRent": 1485,
+          "sqft": 707,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1421",
+          "rent": 1647,
+          "baseRent": 1520,
+          "sqft": 707,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1428",
+          "rent": 1652,
+          "baseRent": 1525,
+          "sqft": 707,
+          "availableFrom": "2027-03-01"
+        }
+      ]
+    },
+    {
+      "name": "A31",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 820,
+      "rentMin": 1652,
+      "rentMax": 1652,
+      "baseRentMin": 1525,
+      "baseRentMax": 1525,
+      "availableFrom": "2027-04-12",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 2210",
+          "rent": 1652,
+          "baseRent": 1525,
+          "sqft": 820,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 3104",
+          "rent": 1652,
+          "baseRent": 1525,
+          "sqft": 820,
+          "availableFrom": "2027-04-12"
+        },
+        {
+          "unit": "Unit 3110",
+          "rent": 1652,
+          "baseRent": 1525,
+          "sqft": 820,
+          "availableFrom": "2027-04-12"
+        },
+        {
+          "unit": "Unit 3204",
+          "rent": 1652,
+          "baseRent": 1525,
+          "sqft": 820,
+          "availableFrom": "2027-04-12"
+        },
+        {
+          "unit": "Unit 3210",
+          "rent": 1652,
+          "baseRent": 1525,
+          "sqft": 820,
+          "availableFrom": "2027-04-12"
+        }
+      ]
+    },
+    {
+      "name": "A3",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 808,
+      "rentMin": 1772,
+      "rentMax": 1872,
+      "baseRentMin": 1645,
+      "baseRentMax": 1745,
+      "availableFrom": "2027-03-01",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 1112",
+          "rent": 1872,
+          "baseRent": 1745,
+          "sqft": 808,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1124",
+          "rent": 1872,
+          "baseRent": 1745,
+          "sqft": 808,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1224",
+          "rent": 1772,
+          "baseRent": 1645,
+          "sqft": 808,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1312",
+          "rent": 1782,
+          "baseRent": 1655,
+          "sqft": 808,
+          "availableFrom": "2027-03-01"
+        }
+      ]
+    },
+    {
+      "name": "B1H",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1052,
+      "rentMin": 1857,
+      "rentMax": 1857,
+      "baseRentMin": 1730,
+      "baseRentMax": 1730,
+      "availableFrom": "2027-03-01",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 1107",
+          "rent": 1857,
+          "baseRent": 1730,
+          "sqft": 1052,
+          "availableFrom": "2027-03-01"
+        }
+      ]
+    },
+    {
+      "name": "B11",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1067,
+      "rentMin": 1907,
+      "rentMax": 1947,
+      "baseRentMin": 1780,
+      "baseRentMax": 1820,
+      "availableFrom": "2027-03-01",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 1207",
+          "rent": 1927,
+          "baseRent": 1800,
+          "sqft": 1067,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1307",
+          "rent": 1937,
+          "baseRent": 1810,
+          "sqft": 1067,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1407",
+          "rent": 1947,
+          "baseRent": 1820,
+          "sqft": 1067,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 3102",
+          "rent": 1907,
+          "baseRent": 1780,
+          "sqft": 1067,
+          "availableFrom": "2027-04-12"
+        },
+        {
+          "unit": "Unit 3112",
+          "rent": 1907,
+          "baseRent": 1780,
+          "sqft": 1067,
+          "availableFrom": "2027-04-12"
+        }
+      ]
+    },
+    {
+      "name": "B3",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1094,
+      "rentMin": 1937,
+      "rentMax": 1947,
+      "baseRentMin": 1810,
+      "baseRentMax": 1820,
+      "availableFrom": "2027-04-12",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 2202",
+          "rent": 1937,
+          "baseRent": 1810,
+          "sqft": 1094,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 2212",
+          "rent": 1937,
+          "baseRent": 1810,
+          "sqft": 1094,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 2302",
+          "rent": 1947,
+          "baseRent": 1820,
+          "sqft": 1094,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 3202",
+          "rent": 1937,
+          "baseRent": 1810,
+          "sqft": 1094,
+          "availableFrom": "2027-04-12"
+        },
+        {
+          "unit": "Unit 3212",
+          "rent": 1937,
+          "baseRent": 1810,
+          "sqft": 1094,
+          "availableFrom": "2027-04-12"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1052,
+      "rentMin": 1942,
+      "rentMax": 1942,
+      "baseRentMin": 1815,
+      "baseRentMax": 1815,
+      "availableFrom": "2027-03-01",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 1119",
+          "rent": 1942,
+          "baseRent": 1815,
+          "sqft": 1052,
+          "availableFrom": "2027-03-01"
+        }
+      ]
+    },
+    {
+      "name": "B2",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1078,
+      "rentMin": 1972,
+      "rentMax": 1972,
+      "baseRentMin": 1845,
+      "baseRentMax": 1845,
+      "availableFrom": "2027-03-01",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 1101",
+          "rent": 1972,
+          "baseRent": 1845,
+          "sqft": 1078,
+          "availableFrom": "2027-03-01"
+        }
+      ]
+    },
+    {
+      "name": "B4",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1106,
+      "rentMin": 2072,
+      "rentMax": 2072,
+      "baseRentMin": 1945,
+      "baseRentMax": 1945,
+      "availableFrom": "2027-04-12",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 2111",
+          "rent": 2072,
+          "baseRent": 1945,
+          "sqft": 1106,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 3101",
+          "rent": 2072,
+          "baseRent": 1945,
+          "sqft": 1106,
+          "availableFrom": "2027-04-12"
+        },
+        {
+          "unit": "Unit 3111",
+          "rent": 2072,
+          "baseRent": 1945,
+          "sqft": 1106,
+          "availableFrom": "2027-04-12"
+        }
+      ]
+    },
+    {
+      "name": "B6",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1139,
+      "rentMin": 2097,
+      "rentMax": 2107,
+      "baseRentMin": 1970,
+      "baseRentMax": 1980,
+      "availableFrom": "2027-04-12",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 2201",
+          "rent": 2097,
+          "baseRent": 1970,
+          "sqft": 1139,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 2211",
+          "rent": 2097,
+          "baseRent": 1970,
+          "sqft": 1139,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 2301",
+          "rent": 2107,
+          "baseRent": 1980,
+          "sqft": 1139,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 3201",
+          "rent": 2097,
+          "baseRent": 1970,
+          "sqft": 1139,
+          "availableFrom": "2027-04-12"
+        },
+        {
+          "unit": "Unit 3211",
+          "rent": 2097,
+          "baseRent": 1970,
+          "sqft": 1139,
+          "availableFrom": "2027-04-12"
+        }
+      ]
+    },
+    {
+      "name": "B5",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1112,
+      "rentMin": 2102,
+      "rentMax": 2112,
+      "baseRentMin": 1975,
+      "baseRentMax": 1985,
+      "availableFrom": "2027-03-01",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 1201",
+          "rent": 2102,
+          "baseRent": 1975,
+          "sqft": 1112,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1301",
+          "rent": 2112,
+          "baseRent": 1985,
+          "sqft": 1112,
+          "availableFrom": "2027-03-01"
+        }
+      ]
+    },
+    {
+      "name": "B71",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1242,
+      "rentMin": 2322,
+      "rentMax": 2447,
+      "baseRentMin": 2195,
+      "baseRentMax": 2320,
+      "availableFrom": "2027-03-01",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 1122",
+          "rent": 2447,
+          "baseRent": 2320,
+          "sqft": 1242,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1204",
+          "rent": 2322,
+          "baseRent": 2195,
+          "sqft": 1242,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1304",
+          "rent": 2332,
+          "baseRent": 2205,
+          "sqft": 1242,
+          "availableFrom": "2027-03-01"
+        }
+      ]
+    },
+    {
+      "name": "B7",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1221,
+      "rentMin": 2412,
+      "rentMax": 2412,
+      "baseRentMin": 2285,
+      "baseRentMax": 2285,
+      "availableFrom": "2027-03-01",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 1104",
+          "rent": 2412,
+          "baseRent": 2285,
+          "sqft": 1221,
+          "availableFrom": "2027-03-01"
+        }
+      ]
+    },
+    {
+      "name": "C2",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1379,
+      "rentMin": 2702,
+      "rentMax": 2722,
+      "baseRentMin": 2575,
+      "baseRentMax": 2595,
+      "availableFrom": "2027-03-01",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 1229",
+          "rent": 2702,
+          "baseRent": 2575,
+          "sqft": 1379,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1329",
+          "rent": 2712,
+          "baseRent": 2585,
+          "sqft": 1379,
+          "availableFrom": "2027-03-01"
+        },
+        {
+          "unit": "Unit 1429",
+          "rent": 2722,
+          "baseRent": 2595,
+          "sqft": 1379,
+          "availableFrom": "2027-03-01"
+        }
+      ]
+    },
+    {
+      "name": "C1",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1346,
+      "rentMin": 2717,
+      "rentMax": 2717,
+      "baseRentMin": 2590,
+      "baseRentMax": 2590,
+      "availableFrom": "2027-03-01",
+      "leaseTerm": "15 months, 16 months, 17 months, 18 months",
+      "units": [
+        {
+          "unit": "Unit 1129",
+          "rent": 2717,
+          "baseRent": 2590,
+          "sqft": 1346,
+          "availableFrom": "2027-03-01"
+        }
+      ]
+    }
+  ],
+  "moveInSpecials": [
+    "Total monthly leasing prices include base rent, all mandatory monthly fees and any user-selected optional fees. Excludes variable or usage-based fees and required charges due at or prior to move-in or at move-out."
+  ],
+  "petPolicy": [
+    {
+      "type": "cats",
+      "allowed": true,
+      "monthlyFee": 25,
+      "oneTimeFee": 200,
+      "deposit": 200,
+      "maxNumber": 2
+    },
+    {
+      "type": "dogs",
+      "allowed": true,
+      "monthlyFee": 25,
+      "oneTimeFee": 200,
+      "deposit": 200,
+      "maxNumber": 2
+    }
+  ],
+  "amenities": [
+    "Dishwasher",
+    "Club House: Sky Lounge",
+    "Fitness Center",
+    "Resident Lounge And Entertainment Kitchen",
+    "Pool And Sun Deck",
+    "Panoramic Views Of The Valley",
+    "Top-Floor Sky Lounge With Valley Views",
+    "Ceiling Fan",
+    "Built-In Entry Mudroom With Cubbies And Coat Hooks*",
+    "Hardwood-Style Flooring",
+    "No Carpet",
+    "Patio Balcony",
+    "Personal Yards*",
+    "Powder Bathrooms*",
+    "Stainless-Steel Appliance Package",
+    "Tiled Backsplashes",
+    "Two Color Palettes Available"
+  ],
+  "totalUnits": 303,
+  "walkScore": 21,
+  "bikeScore": 28,
+  "photoCount": 30
+},
+{
+  "listingId": "1001413708",
+  "listingType": "building",
+  "name": "MAA Quarry Oaks",
+  "url": "https://www.zillow.com/apartments/austin-tx/maa-quarry-oaks/5XhswS/",
+  "address": "6263 McNeil Dr, Austin, TX 78729",
+  "street": "6263 McNeil Dr",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78729",
+  "latitude": 30.440384,
+  "longitude": -97.74715,
+  "propertyType": "BUILDING",
+  "rentMin": 986,
+  "rentMax": 1726,
+  "baseRentMin": 883,
+  "baseRentMax": 1623,
+  "bedsMin": 1,
+  "bedsMax": 3,
+  "unitsAvailable": 27,
+  "unitTypes": [
+    {
+      "beds": 1,
+      "rentFrom": 986
+    },
+    {
+      "beds": 2,
+      "rentFrom": 1491
+    },
+    {
+      "beds": 3,
+      "rentFrom": 1726
+    }
+  ],
+  "imageUrl": "https://photos.zillowstatic.com/fp/28e1a1d70d2864469da77126103d4400-p_e.jpg",
+  "has3DTour": false,
+  "detailsLoaded": true,
+  "scrapedAt": "2026-12-29T16:25:37+00:00",
+  "phone": "(737) 252-5848",
+  "neighborhood": "McNeil",
+  "county": "Travis County",
+  "description": "TOUR YOUR WAY! We have a tour to fit your needs- virtual, self-guided, or agent-guided. Live the luxe life at MAA Quarry Oaks in Austin, TX. Apartment homes are available in one-, two-, and three-bedroom floor plans with designer-inspired finishes, including vaulted ceilings, balconies, Travertine fireplaces, and direct access garages in select homes. If the 24-hour fitness center and sand volleyball court don't entice you, chances are the two sparkling swimming pools and clubhouse with complimentary Wi-Fi will get your attention. MAA Quarry Oaks is near several grocery shopping and dining options, and only six minutes from Rattan Creek Park. Stay close to home, or head to downtown Austin and be there in less than half an hour.",
+  "floorPlans": [
+    {
+      "name": "11A-FP",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 619,
+      "rentMin": 986,
+      "rentMax": 1096,
+      "baseRentMin": 883,
+      "baseRentMax": 993,
+      "availableFrom": "2026-12-22",
+      "leaseTerm": "14 Months",
+      "units": [
+        {
+          "unit": "Unit 01213",
+          "rent": 1096,
+          "baseRent": 993,
+          "sqft": 619,
+          "availableFrom": "2026-12-22"
+        },
+        {
+          "unit": "Unit 011033",
+          "rent": 1056,
+          "baseRent": 953,
+          "sqft": 619,
+          "availableFrom": "2027-03-08"
+        },
+        {
+          "unit": "Unit 011715",
+          "rent": 1086,
+          "baseRent": 983,
+          "sqft": 619,
+          "availableFrom": "2026-12-23"
+        },
+        {
+          "unit": "Unit 011825",
+          "rent": 986,
+          "baseRent": 883,
+          "sqft": 619,
+          "availableFrom": "2027-01-28"
+        },
+        {
+          "unit": "Unit 012023",
+          "rent": 986,
+          "baseRent": 883,
+          "sqft": 619,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 012425",
+          "rent": 986,
+          "baseRent": 883,
+          "sqft": 619,
+          "availableFrom": "now"
+        },
+        {
+          "unit": "Unit 011515",
+          "rent": 1071,
+          "baseRent": 968,
+          "sqft": 619,
+          "availableFrom": "2026-12-31"
+        },
+        {
+          "unit": "Unit 01515",
+          "rent": 996,
+          "baseRent": 893,
+          "sqft": 619,
+          "availableFrom": "2027-01-17"
+        }
+      ]
+    },
+    {
+      "name": "11B-FP",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 697,
+      "rentMin": 1036,
+      "rentMax": 1216,
+      "baseRentMin": 933,
+      "baseRentMax": 1113,
+      "availableFrom": "2026-12-23",
+      "leaseTerm": "14 Months",
+      "units": [
+        {
+          "unit": "Unit 011326",
+          "rent": 1071,
+          "baseRent": 968,
+          "sqft": 697,
+          "availableFrom": "2026-12-23"
+        },
+        {
+          "unit": "Unit 011414",
+          "rent": 1216,
+          "baseRent": 1113,
+          "sqft": 697,
+          "availableFrom": "2027-01-09"
+        },
+        {
+          "unit": "Unit 01714",
+          "rent": 1066,
+          "baseRent": 963,
+          "sqft": 697,
+          "availableFrom": "2026-12-30"
+        },
+        {
+          "unit": "Unit 01724",
+          "rent": 1036,
+          "baseRent": 933,
+          "sqft": 697,
+          "availableFrom": "2026-12-30"
+        },
+        {
+          "unit": "Unit 01824",
+          "rent": 1036,
+          "baseRent": 933,
+          "sqft": 697,
+          "availableFrom": "2026-12-30"
+        },
+        {
+          "unit": "Unit 01826",
+          "rent": 1051,
+          "baseRent": 948,
+          "sqft": 697,
+          "availableFrom": "2027-02-07"
+        }
+      ]
+    },
+    {
+      "name": "11C-FP",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 786,
+      "rentMin": 1066,
+      "rentMax": 1161,
+      "baseRentMin": 963,
+      "baseRentMax": 1058,
+      "availableFrom": "2026-12-23",
+      "leaseTerm": "14 Months",
+      "units": [
+        {
+          "unit": "Unit 011417",
+          "rent": 1161,
+          "baseRent": 1058,
+          "sqft": 786,
+          "availableFrom": "2027-02-06"
+        },
+        {
+          "unit": "Unit 011421",
+          "rent": 1081,
+          "baseRent": 978,
+          "sqft": 786,
+          "availableFrom": "2026-12-30"
+        },
+        {
+          "unit": "Unit 011427",
+          "rent": 1066,
+          "baseRent": 963,
+          "sqft": 786,
+          "availableFrom": "2026-12-23"
+        },
+        {
+          "unit": "Unit 01921",
+          "rent": 1066,
+          "baseRent": 963,
+          "sqft": 786,
+          "availableFrom": "now"
+        }
+      ]
+    },
+    {
+      "name": "11E-FP",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 952,
+      "rentMin": 1176,
+      "rentMax": 1176,
+      "baseRentMin": 1073,
+      "baseRentMax": 1073,
+      "availableFrom": "2027-02-05",
+      "leaseTerm": "14 Months",
+      "units": [
+        {
+          "unit": "Unit 01431",
+          "rent": 1176,
+          "baseRent": 1073,
+          "sqft": 952,
+          "availableFrom": "2027-02-05"
+        }
+      ]
+    },
+    {
+      "name": "11D-FP",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 872,
+      "rentMin": 1236,
+      "rentMax": 1236,
+      "baseRentMin": 1133,
+      "baseRentMax": 1133,
+      "availableFrom": "2027-02-09",
+      "leaseTerm": "14 Months",
+      "units": [
+        {
+          "unit": "Unit 01518",
+          "rent": 1236,
+          "baseRent": 1133,
+          "sqft": 872,
+          "availableFrom": "2027-02-09"
+        }
+      ]
+    },
+    {
+      "name": "22C-FP",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1262,
+      "rentMin": 1491,
+      "rentMax": 1596,
+      "baseRentMin": 1388,
+      "baseRentMax": 1493,
+      "availableFrom": "2026-12-23",
+      "leaseTerm": "14 Months",
+      "units": [
+        {
+          "unit": "Unit 011538",
+          "rent": 1491,
+          "baseRent": 1388,
+          "sqft": 1262,
+          "availableFrom": "2026-12-23"
+        },
+        {
+          "unit": "Unit 012132",
+          "rent": 1526,
+          "baseRent": 1423,
+          "sqft": 1262,
+          "availableFrom": "2027-01-14"
+        },
+        {
+          "unit": "Unit 01732",
+          "rent": 1596,
+          "baseRent": 1493,
+          "sqft": 1262,
+          "availableFrom": "2027-02-21"
+        }
+      ]
+    },
+    {
+      "name": "22B-FP",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1140,
+      "rentMin": 1496,
+      "rentMax": 1501,
+      "baseRentMin": 1393,
+      "baseRentMax": 1398,
+      "availableFrom": "2027-02-25",
+      "leaseTerm": "14 Months",
+      "units": [
+        {
+          "unit": "Unit 011122",
+          "rent": 1501,
+          "baseRent": 1398,
+          "sqft": 1140,
+          "availableFrom": "2027-02-25"
+        },
+        {
+          "unit": "Unit 012232",
+          "rent": 1496,
+          "baseRent": 1393,
+          "sqft": 1140,
+          "availableFrom": "2027-03-26"
+        }
+      ]
+    },
+    {
+      "name": "22A-FP",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1059,
+      "rentMin": 1506,
+      "rentMax": 1506,
+      "baseRentMin": 1403,
+      "baseRentMax": 1403,
+      "availableFrom": "2027-01-20",
+      "leaseTerm": "14 Months",
+      "units": [
+        {
+          "unit": "Unit 01524",
+          "rent": 1506,
+          "baseRent": 1403,
+          "sqft": 1059,
+          "availableFrom": "2027-01-20"
+        }
+      ]
+    },
+    {
+      "name": "32A-FP",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1381,
+      "rentMin": 1726,
+      "rentMax": 1726,
+      "baseRentMin": 1623,
+      "baseRentMax": 1623,
+      "availableFrom": "2026-12-23",
+      "leaseTerm": "10 Months",
+      "units": [
+        {
+          "unit": "Unit 01632",
+          "rent": 1726,
+          "baseRent": 1623,
+          "sqft": 1381,
+          "availableFrom": "2026-12-23"
+        }
+      ]
+    }
+  ],
+  "moveInSpecials": [
+    "Lease Now for up to 1 month of free base rent! Certain fees and exclusions apply."
+  ],
+  "petPolicy": [
+    {
+      "type": "other",
+      "allowed": true,
+      "monthlyFee": 10,
+      "oneTimeFee": 400,
+      "deposit": null,
+      "maxNumber": 2
+    },
+    {
+      "type": "cats",
+      "allowed": true,
+      "monthlyFee": 10,
+      "oneTimeFee": 400,
+      "deposit": null,
+      "maxNumber": 2
+    },
+    {
+      "type": "dogs",
+      "allowed": true,
+      "monthlyFee": 10,
+      "oneTimeFee": 400,
+      "deposit": null,
+      "maxNumber": 2
+    }
+  ],
+  "amenities": [
+    "Dryer",
+    "Washer",
+    "Disabled Access: Handicap Accessible",
+    "Business Center With WiFi",
+    "Conference Room",
+    "Fitness Center",
+    "Volleyball Court",
+    "Laundry: In Unit",
+    "Swimming Pool",
+    "Barbecue: Outdoor Grill Area",
+    "Playground",
+    "Sundeck",
+    "Gated Entry: Gated Community",
+    "On-Site Maintenance: Emergency Maintenance",
+    "Package Service",
+    "Storage Space: Storage Units",
+    "Pool View",
+    "Washer And Dryer",
+    "1059 SQ FT",
+    "11 A-Fp",
+    "11 B-Fp",
+    "11 C-Fp",
+    "11 D-Fp",
+    "11 E-Fp",
+    "1140 SQ FT",
+    "1262 SQ FT",
+    "1381 SQ FT",
+    "22 A-Fp",
+    "22 B-Fp",
+    "22 C-Fp",
+    "32 A-Fp",
+    "619 SQ FT",
+    "697 SQ FT",
+    "786 SQ FT",
+    "872 SQ FT",
+    "952 SQ FT",
+    "Cabinet Upgrade",
+    "Countertops",
+    "Fireplace",
+    "Kitchen & Bath Upgrades",
+    "Select K/B Upgrades",
+    "Upgrade",
+    "Covered Parking: Carports",
+    "Garage Parking"
+  ],
+  "totalUnits": 533,
+  "walkScore": 58,
+  "transitScore": 0,
+  "bikeScore": 63,
+  "photoCount": 19
+}]

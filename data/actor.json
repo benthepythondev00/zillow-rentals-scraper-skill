@@ -1,0 +1,163 @@
+{
+  "actor": "benthepythondev/zillow-rentals-scraper",
+  "actor_id": "Rjp5UiIzCpAb5EEGG",
+  "name": "zillow-rentals-scraper",
+  "title": "Zillow Scraper: Apartments for Rent + Rent Change Monitor",
+  "description": "Zillow API alternative: export apartment and house rentals for any US city or ZIP, then schedule it to get only new listings and rent cuts with the previous rent. Floor plans, available units, leasing phone, move-in specials, pet policy. Rent, beds, baths and type filters. JSON, CSV, API.",
+  "seo_title": "Zillow API Alternative: Rent Prices & Rent Drop Alerts",
+  "seo_description": "Export Zillow apartment and house rentals for any US city or ZIP. Schedule it to catch new listings and rent drops with the previous rent. JSON, CSV, API.",
+  "categories": [
+    "REAL_ESTATE",
+    "LEAD_GENERATION",
+    "AUTOMATION"
+  ],
+  "is_public": true,
+  "is_deprecated": false,
+  "is_listed": true,
+  "store_url": "https://apify.com/benthepythondev/zillow-rentals-scraper",
+  "markdown_url": "https://apify.com/benthepythondev/zillow-rentals-scraper.md",
+  "mcp_url": "https://mcp.apify.com/?tools=benthepythondev/zillow-rentals-scraper",
+  "standby_url": "https://benthepythondev--zillow-rentals-scraper.apify.actor",
+  "pricing_model": "PAY_PER_EVENT",
+  "pricing_effective_since": "2026-10-02T13:37:20.466Z",
+  "pricing_events": [
+    {
+      "event": "apify-actor-start",
+      "price_usd": 5e-05,
+      "tier_prices_usd": {
+        "FREE": 5e-05,
+        "BRONZE": 4.75e-05,
+        "SILVER": 4.5e-05,
+        "GOLD": 4.25e-05
+      },
+      "title": "Actor Start"
+    },
+    {
+      "event": "apify-default-dataset-item",
+      "price_usd": 0.005,
+      "tier_prices_usd": {
+        "FREE": 0.005,
+        "BRONZE": 0.00475,
+        "SILVER": 0.0045,
+        "GOLD": 0.00425
+      },
+      "title": "Listing"
+    }
+  ],
+  "default_run_options": {
+    "build": "latest",
+    "memory_mbytes": 512,
+    "timeout_secs": 3600
+  },
+  "latest_build": {
+    "build_id": "92UnFGNKsEgARAkCC",
+    "build_number": "1.1.11",
+    "finished_at": "2026-12-20T18:01:43.998Z",
+    "min_memory_mbytes": null,
+    "max_memory_mbytes": 1024,
+    "max_run_duration_secs": null
+  },
+  "input_keys": [
+    "includeDetails",
+    "locations",
+    "maxRent",
+    "maxResults",
+    "minBaths",
+    "minBeds",
+    "minRent",
+    "monitorId",
+    "onlyChanges",
+    "propertyType"
+  ],
+  "input_max_results": {
+    "type": "integer",
+    "default": 10,
+    "prefill": 10,
+    "minimum": 1,
+    "maximum": 10000
+  },
+  "input_schema": {
+    "includeDetails": {
+      "type": "boolean",
+      "default": true
+    },
+    "locations": {
+      "type": "array",
+      "default": [
+        "Austin, TX"
+      ],
+      "prefill": [
+        "Austin, TX"
+      ],
+      "maxItems": 50,
+      "editor": "stringList",
+      "items_type": "string"
+    },
+    "maxRent": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000000,
+      "editor": "number"
+    },
+    "maxResults": {
+      "type": "integer",
+      "default": 10,
+      "prefill": 10,
+      "minimum": 1,
+      "maximum": 10000,
+      "editor": "number"
+    },
+    "minBaths": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10,
+      "editor": "number"
+    },
+    "minBeds": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10,
+      "editor": "number"
+    },
+    "minRent": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000000,
+      "editor": "number"
+    },
+    "monitorId": {
+      "type": "string",
+      "editor": "textfield"
+    },
+    "onlyChanges": {
+      "type": "boolean",
+      "default": false
+    },
+    "propertyType": {
+      "type": "string",
+      "default": "any",
+      "enum": [
+        "any",
+        "apartments",
+        "houses",
+        "townhomes"
+      ],
+      "editor": "select"
+    }
+  },
+  "actor_permission_level": "LIMITED_PERMISSIONS",
+  "stats": {
+    "total_runs": 771,
+    "total_users": 5,
+    "users_30_days": 0,
+    "last_run_started_at": "2026-12-29T16:38:01.933Z",
+    "public_runs_30_days": {
+      "ABORTED": 0,
+      "FAILED": 0,
+      "SUCCEEDED": 23,
+      "TIMED-OUT": 0,
+      "TOTAL": 23
+    }
+  },
+  "generated_from": "https://api.apify.com/v2/acts/benthepythondev~zillow-rentals-scraper"
+}

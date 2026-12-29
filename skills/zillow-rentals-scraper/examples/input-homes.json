@@ -1,0 +1,10 @@
+{
+  "locations": [
+    "78704"
+  ],
+  "maxResults": 2,
+  "propertyType": "houses",
+  "minRent": 2000,
+  "maxRent": 6000,
+  "includeDetails": true
+}

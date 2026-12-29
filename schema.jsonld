@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "Zillow Rentals Scraper Agent Skill (SKILL.md + skills.sh)",
+  "description": "Portable SKILL.md and standard-library Python CLI for scraping US Zillow rental listings through the Zillow Rentals Scraper Apify Actor, returning structured JSON rows for apartment buildings and single homes for rent with rent range, base rent, beds, baths, floor plans and units, availability, phone, move-in specials, pet policy, amenities, scores, rent history and scheduled new-listing and rent-drop changes.",
+  "codeRepository": "https://github.com/benthepythondev00/zillow-rentals-scraper-skill",
+  "programmingLanguage": "Python",
+  "license": "https://opensource.org/licenses/MIT",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "author": {
+    "@type": "Person",
+    "name": "Ben",
+    "alternateName": "benthepythondev",
+    "url": "https://apify.com/benthepythondev"
+  },
+  "isBasedOn": {
+    "@type": "SoftwareApplication",
+    "name": "Zillow Scraper: Apartments for Rent + Rent Change Monitor",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Cloud",
+    "url": "https://apify.com/benthepythondev/zillow-rentals-scraper"
+  }
+}

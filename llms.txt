@@ -1,0 +1,45 @@
+# Zillow Rentals Scraper Agent Skill
+
+> Portable SKILL.md skill and Python CLI for scraping US Zillow rental listings through the Zillow Rentals Scraper Apify Actor, returning structured JSON rows for apartment buildings and single homes for rent with rent range, base rent, beds, baths, floor plans and units, availability, phone, move-in specials, pet policy, amenities, scores, rent history and scheduled new-listing and rent-drop changes.
+
+## Install
+
+- Command: `npx skills add benthepythondev00/zillow-rentals-scraper-skill --skill zillow-rentals-scraper -y`
+- Skill file: https://raw.githubusercontent.com/benthepythondev00/zillow-rentals-scraper-skill/main/skills/zillow-rentals-scraper/SKILL.md
+- Live Actor: https://apify.com/benthepythondev/zillow-rentals-scraper
+- MCP endpoint: https://mcp.apify.com/?tools=benthepythondev/zillow-rentals-scraper
+
+## What it does
+
+- Inputs: `locations` (array up to 50 city-state names, ZIP codes or Zillow rental search URLs, default `["Austin, TX"]`), `maxResults` (integer 1 to 10000, schema default 10, source fallback 20 if missing or 0), `minRent` and `maxRent` (0 to 1000000), `minBeds` and `minBaths` (0 to 10), `propertyType` (`any`, `apartments`, `houses`, `townhomes`), `includeDetails` (boolean, default true), `onlyChanges` (boolean, default false) and `monitorId` (string).
+- Returns one JSON row per rental listing. Building rows carry up to 37 keys in the 3-row sample: identity (`listingId`, `listingType`, `name`, `url`, `propertyType`), location (`address`, `street`, `city`, `state`, `zip`, `neighborhood`, `county`, `latitude`, `longitude`), rent and size (`rentMin`, `rentMax`, `baseRentMin`, `baseRentMax`, `bedsMin`, `bedsMax`, `baths`, `sqft`, `unitTypes`, `unitsAvailable`, `totalUnits`, `availableFrom`, `daysOnZillow`, `rentZestimate`, `priceHistory`), detail arrays (`floorPlans` with `units`, `moveInSpecials`, `petPolicy`, `allowedPets`, `fees`, `amenities`, `leaseTerm`), contact (`phone`, `leasingContact`, `agentName`, `brokerName`), content and scores (`description`, `walkScore`, `transitScore`, `bikeScore`, `has3DTour`, `photoCount`, `imageUrl`, `yearBuilt`, `detailsLoaded`, `scrapedAt`).
+- Monitor runs add `changeType` (`new`, `rent_up`, `rent_down`, `availability_change`, `special_added`, `special_removed`), `previousRent`, `currentRent`, `rentDelta`, `rentDeltaPct`, `previousUnitsAvailable`, `firstSeen` and `lastSeen`. A listing can emit several rows in one run.
+- Status runs save one object `{"status": "no_results", "message": "..."}` or `{"status": "unknown_location", "location": "...", "message": "..."}` instead of listing rows; both are billed as one result event.
+- Null values are omitted from rows. A missing key means Zillow did not publish it. `leasingContact`, `agentName` and `yearBuilt` were absent on all 2026-12-29 sample runs.
+- Live default sample run `Uey0VHJQEgFolNG6h` (dataset `eA1QQ4NRp0a71Bq33`) on 2026-12-29 returned 3 Austin building rows: Lookout `2738891304` (`$1330` to `$2780`, 42 units available, 15 floor plans), Big Valley `2775876226` (`$1392` to `$2722`, 63 units) and MAA Quarry Oaks `1001413708` (`$986` to `$1726`, 27 units).
+- Live home sample run `fefuLSaOvJsHs70rx` (dataset `JMn6EXVgeDiIyNbBu`) returned 2 homes in 78704: `3000 S 5th St` `29476766` (`$5000`, 5 beds, 2 baths, 1600 sqft, `rentZestimate` `4411`) and `2404 Forest Ave` `29474865` (`$3000`, 2 beds, 1 bath, `brokerName` `Copland Property Group`).
+- Live monitor run `qej7DWFLiuBEi224x` (`monitorId` `ie-skill-selftest-78704`, dataset `X5SJO8F72tUGcyGns`) saved 1 `changeType: "new"` row for Fifteen15 South Lamar Apartments `2747966700` (`currentRent` `1334`). Immediate repeat run `AgKPRSYe5SaQOC8Ih` (dataset `FbjaMnXlqPqZMfaD4`) saved one `no_results` row and charged one start plus one result event.
+- Live unknown-location run `bdDQ4aj7fSlNLpTe2` (dataset `JshVbiS5row8UwgbA`) saved one `unknown_location` row for `Zzqxv, QQ`.
+- Live Standby probe `jYjzMj4brW0NUAKbF` returned HTTP 200 with one 24-key search-only row (`detailsLoaded: false`) from `https://benthepythondev--zillow-rentals-scraper.apify.actor/?locations=Austin,%20TX&maxResults=1&includeDetails=false`.
+- Trap: `propertyType: "houses"` and rent filters are Zillow request filters, not strict row guarantees. Run `uF01Ty8ISHPJIuZPo` returned two `building` rows including Sonora with `rentMin` `1333` under `minRent: 2000`.
+- Live build `1.1.11` (`92UnFGNKsEgARAkCC`) of Actor `Rjp5UiIzCpAb5EEGG`, max memory 1024 MB, `LIMITED_PERMISSIONS` with `datasets.write` only, `usesStandbyMode: true`.
+- Bundled CLI: `skills/zillow-rentals-scraper/scripts/query_zillow_rentals.py` (standard library only, `APIFY_TOKEN` from the environment, `--dry-run`, worst-case charge cap with a `$0.005` buffer, `memory=512`, local filters `--listing-type`, `--change-type`, `--contains`, `--has-phone`, `--has-special`, `--has-3d-tour`, `--details-only`, `--dedupe-by-id`, sorting `--sort rent-asc|rent-desc|beds-desc|units-desc|sqft-desc|name`, `--top`, `--output`). Status rows are dropped from listing output with a stderr note.
+- Pricing checked live 2026-12-29, effective 2026-10-02T13:37:20.466Z: pay per event, `$0.005` per saved listing and `$0.00005` per Actor Start event on Free, `$0.00475` and `$0.0000475` Bronze, `$0.0045` and `$0.000045` Silver, `$0.00425` and `$0.0000425` Gold. The Store markdown shows `from $4.25 / 1,000 listings`. The owner pricing record also declares Platinum and Diamond at the Gold rate. A normal run costs at most `maxResults * $0.005 + $0.00005` on Free (`$0.01505` for 3 listings, `$0.05005` for 10, `$0.50005` for 100); a monitor run estimates `4 * maxResults` rows; a no-match, quiet monitor or unknown-location run costs `$0.00505` on Free.
+- Zillow robots.txt answered HTTP 200 on 2026-12-29 and allows `/homes/for_rent/`. Zillow terms apply to use of the data. The Actor and this skill are independent and not affiliated with Zillow; collect phone numbers and agent names under applicable privacy and marketing law.
+
+## Reference
+
+- Actor inputs: https://raw.githubusercontent.com/benthepythondev00/zillow-rentals-scraper-skill/main/skills/zillow-rentals-scraper/references/actor-inputs.md
+- Output fields: https://raw.githubusercontent.com/benthepythondev00/zillow-rentals-scraper-skill/main/skills/zillow-rentals-scraper/references/output-fields.md
+- Zillow data notes: https://raw.githubusercontent.com/benthepythondev00/zillow-rentals-scraper-skill/main/skills/zillow-rentals-scraper/references/zillow-data-notes.md
+- Example input: https://raw.githubusercontent.com/benthepythondev00/zillow-rentals-scraper-skill/main/skills/zillow-rentals-scraper/examples/input-sample.json
+- Sample output: https://raw.githubusercontent.com/benthepythondev00/zillow-rentals-scraper-skill/main/skills/zillow-rentals-scraper/examples/real-sample-output.json
+- Home sample output: https://raw.githubusercontent.com/benthepythondev00/zillow-rentals-scraper-skill/main/skills/zillow-rentals-scraper/examples/home-sample-output.json
+- Monitor sample output: https://raw.githubusercontent.com/benthepythondev00/zillow-rentals-scraper-skill/main/skills/zillow-rentals-scraper/examples/monitor-sample-output.json
+- Structured data (JSON-LD): https://raw.githubusercontent.com/benthepythondev00/zillow-rentals-scraper-skill/main/schema.jsonld
+- Repository: https://github.com/benthepythondev00/zillow-rentals-scraper-skill
+
+## Attribution
+
+Built by Ben (benthepythondev on Apify): https://apify.com/benthepythondev
+Live Actor: https://apify.com/benthepythondev/zillow-rentals-scraper
